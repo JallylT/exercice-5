@@ -226,10 +226,10 @@ Pour un catalogue de produits en phase initiale, je recommande :
 - Monitorer avec Prometheus/Grafana intégrés
 
 **Quand utiliser Kubernetes :**
-- ✅ Production avec trafic important et besoin de haute disponibilité
-- ✅ Architecture microservices
-- ❌ Petit projet ou MVP (over-engineering)
-- ❌ Équipe sans compétences DevOps (courbe d'apprentissage)
+- Production avec trafic important et besoin de haute disponibilité
+- Architecture microservices
+- Petit projet ou MVP (over-engineering)
+- Équipe sans compétences DevOps (courbe d'apprentissage)
 
 ## 4. Intégration Continue / Déploiement Continu (CI/CD)
 
@@ -285,15 +285,15 @@ jobs:
 ```
 
 **Tests exécutés :**
-- ✅ **Tests unitaires** (Product entity, Use Cases avec mocks)
+- **Tests unitaires** (Product entity, Use Cases avec mocks)
   - Rapides (< 2 secondes pour toute la suite)
   - Pas de dépendances externes
   
-- ✅ **Tests d'intégration** (InMemoryProductRepository)
+- **Tests d'intégration** (InMemoryProductRepository)
   - Validation du contrat des ports
   - Execution en mémoire (rapide)
   
-- ✅ **Tests E2E** (optionnel, avec base de données test via Testcontainers)
+- **Tests E2E** (optionnel, avec base de données test via Testcontainers)
   - Valide l'application complète
   - Plus lents mais plus fiables
 

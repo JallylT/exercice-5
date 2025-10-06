@@ -1,31 +1,4 @@
 
-# Tests et Stratégies de Déploiement - Clean Architecture
-
-## PROJET
-
-> **Note importante** : Ce TP a été entièrement réalisé avec succès. Voir les fichiers suivants pour les détails :
-> - **[QUICKSTART.md](./QUICKSTART.md)** - Guide de démarrage rapide
-> - **[COMPLETION_REPORT.md](./COMPLETION_REPORT.md)** - Rapport de complétion détaillé
-> - **[DEPLOYMENT_STRATEGY.md](./DEPLOYMENT_STRATEGY.md)** - Réponse à la Partie 3 (12+ pages)
-> - **[PROJECT_README.md](./PROJECT_README.md)** - Documentation technique complète
-
-### Résultats
-- **81 tests** passés (100% de succès)
-- **100% de couverture** de code
-- **Documentation complète** sur les stratégies de déploiement
-- **Architecture propre** avec séparation des couches
-- **Prêt pour la production** (Docker, CI/CD, etc.)
-
-### Commandes Rapides
-```powershell
-npm install              # Installer les dépendances
-npm test                 # Exécuter les tests
-npm run test:coverage    # Voir la couverture
-npx ts-node src/example.ts  # Voir l'exemple en action
-```
-
----
-
 ## TP : Tests et Stratégies de Déploiement pour une Application Clean Architecture
 
 ### Contexte
